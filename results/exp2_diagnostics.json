@@ -1,0 +1,68 @@
+{
+  "0.1": {
+    "inventory": {
+      "max_lambda_dt_ask": 1.4966768828159696,
+      "max_lambda_dt_bid": 1.5655657167068413,
+      "invalid_prob_count": 107.0,
+      "simultaneous_count": 14070.0,
+      "neg_delta_a_count": 1209.0,
+      "neg_delta_b_count": 1243.0,
+      "total_ask_fills": 56028.0,
+      "total_bid_fills": 56136.0
+    },
+    "symmetric": {
+      "max_lambda_dt_ask": 0.2658686840706723,
+      "max_lambda_dt_bid": 0.2658686840706723,
+      "invalid_prob_count": 0.0,
+      "simultaneous_count": 14077.0,
+      "neg_delta_a_count": 0.0,
+      "neg_delta_b_count": 0.0,
+      "total_ask_fills": 53024.0,
+      "total_bid_fills": 53143.0
+    }
+  },
+  "0.01": {
+    "inventory": {
+      "max_lambda_dt_ask": 0.4225885147591304,
+      "max_lambda_dt_bid": 0.408870682868914,
+      "invalid_prob_count": 0.0,
+      "simultaneous_count": 13290.0,
+      "neg_delta_a_count": 0.0,
+      "neg_delta_b_count": 0.0,
+      "total_ask_fills": 51732.0,
+      "total_bid_fills": 51831.0
+    },
+    "symmetric": {
+      "max_lambda_dt_ask": 0.25837161769733497,
+      "max_lambda_dt_bid": 0.25837161769733497,
+      "invalid_prob_count": 0.0,
+      "simultaneous_count": 13265.0,
+      "neg_delta_a_count": 0.0,
+      "neg_delta_b_count": 0.0,
+      "total_ask_fills": 51498.0,
+      "total_bid_fills": 51663.0
+    }
+  },
+  "0.5": {
+    "inventory": {
+      "max_lambda_dt_ask": 5.8432014416780875,
+      "max_lambda_dt_bid": 5.8432014416780875,
+      "invalid_prob_count": 36444.0,
+      "simultaneous_count": 15705.0,
+      "neg_delta_a_count": 22772.0,
+      "neg_delta_b_count": 22768.0,
+      "total_ask_fills": 69958.0,
+      "total_bid_fills": 69992.0
+    },
+    "symmetric": {
+      "max_lambda_dt_ask": 0.2953125000000009,
+      "max_lambda_dt_bid": 0.2953125000000009,
+      "invalid_prob_count": 0.0,
+      "simultaneous_count": 17387.0,
+      "neg_delta_a_count": 0.0,
+      "neg_delta_b_count": 0.0,
+      "total_ask_fills": 58939.0,
+      "total_bid_fills": 58984.0
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "0.1": {
+    "inventory": {
+      "max_lambda_dt_ask": 1.1563254236682827,
+      "max_lambda_dt_bid": 1.1563254236682827,
+      "invalid_prob_count": 31.0,
+      "simultaneous_count": 10588.0,
+      "neg_delta_a_count": 133.0,
+      "neg_delta_b_count": 146.0,
+      "total_ask_fills": 48420.0,
+      "total_bid_fills": 48511.0
+    },
+    "symmetric": {
+      "max_lambda_dt_ask": 0.2654701799973389,
+      "max_lambda_dt_bid": 0.2654701799973389,
+      "invalid_prob_count": 0.0,
+      "simultaneous_count": 10535.0,
+      "neg_delta_a_count": 0.0,
+      "neg_delta_b_count": 0.0,
+      "total_ask_fills": 45730.0,
+      "total_bid_fills": 45828.0
+    }
+  },
+  "0.01": {
+    "inventory": {
+      "max_lambda_dt_ask": 0.3925244888470307,
+      "max_lambda_dt_bid": 0.4053897407633218,
+      "invalid_prob_count": 0.0,
+      "simultaneous_count": 12884.0,
+      "neg_delta_a_count": 0.0,
+      "neg_delta_b_count": 0.0,
+      "total_ask_fills": 50965.0,
+      "total_bid_fills": 51078.0
+    },
+    "symmetric": {
+      "max_lambda_dt_ask": 0.25833286486121443,
+      "max_lambda_dt_bid": 0.25833286486121443,
+      "invalid_prob_count": 0.0,
+      "simultaneous_count": 12889.0,
+      "neg_delta_a_count": 0.0,
+      "neg_delta_b_count": 0.0,
+      "total_ask_fills": 50751.0,
+      "total_bid_fills": 50960.0
+    }
+  },
+  "0.5": {
+    "inventory": {
+      "max_lambda_dt_ask": 8.63029630414597,
+      "max_lambda_dt_bid": 7.7120098821452325,
+      "invalid_prob_count": 5041.0,
+      "simultaneous_count": 5437.0,
+      "neg_delta_a_count": 6977.0,
+      "neg_delta_b_count": 7096.0,
+      "total_ask_fills": 38855.0,
+      "total_bid_fills": 38922.0
+    },
+    "symmetric": {
+      "max_lambda_dt_ask": 0.29310594118877975,
+      "max_lambda_dt_bid": 0.29310594118877975,
+      "invalid_prob_count": 0.0,
+      "simultaneous_count": 5456.0,
+      "neg_delta_a_count": 0.0,
+      "neg_delta_b_count": 0.0,
+      "total_ask_fills": 30272.0,
+      "total_bid_fills": 30453.0
+    }
+  },
+  "_spread_stats": {
+    "0.1": {
+      "min": 1.2907704227514234,
+      "max": 1.6907704227514233,
+      "avg": 1.4907704227514234
+    },
+    "0.01": {
+      "min": 1.3289085437337023,
+      "max": 1.3689085437337023,
+      "avg": 1.3489085437337023
+    },
+    "0.5": {
+      "min": 1.1507282898071234,
+      "max": 3.150728289807123,
+      "avg": 2.150728289807123
+    }
+  }
+}

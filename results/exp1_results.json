@@ -1,0 +1,48 @@
+{
+  "value_function": "-exp(-gamma*x)*exp(-gamma*q*s)*exp(gamma**2*q**2*sigma**2*(T - t)/2)",
+  "verify_value_function": {
+    "mgf_exponent": "gamma**2*q**2*sigma**2*(T - t)/2 - gamma*q*s",
+    "matches_value_function": true
+  },
+  "indifference_checks": {
+    "ask_equality": true,
+    "bid_equality": true,
+    "method": "symbolic"
+  },
+  "reservation_prices": {
+    "ask": "gamma*sigma**2*(1 - 2*q)*(T - t)/2 + s",
+    "bid": "gamma*sigma**2*(T - t)*(-2*q - 1)/2 + s",
+    "center": "-T*gamma*q*sigma**2 + gamma*q*sigma**2*t + s"
+  },
+  "theta_pde": {
+    "theta": "-gamma*q**2*sigma**2*(T - t)/2 + q*s",
+    "theta_pde": "0",
+    "reservation_bid_theta": "-T*gamma*q*sigma**2 - T*gamma*sigma**2/2 + gamma*q*sigma**2*t + gamma*sigma**2*t/2 + s",
+    "reservation_ask_theta": "-T*gamma*q*sigma**2 + T*gamma*sigma**2/2 + gamma*q*sigma**2*t - gamma*sigma**2*t/2 + s"
+  },
+  "foc": {
+    "foc_ask": "-gamma*lambda_a*exp(-gamma*(delta_a - gamma*sigma**2*(1 - 2*q)*(T - t)/2)) + lambda_prime_a*(-1 + exp(-gamma*(delta_a - gamma*sigma**2*(1 - 2*q)*(T - t)/2)))",
+    "foc_bid": "-gamma*lambda_b*exp(-gamma*(delta_b + gamma*sigma**2*(T - t)*(-2*q - 1)/2)) + lambda_prime_b*(-1 + exp(-gamma*(delta_b + gamma*sigma**2*(T - t)*(-2*q - 1)/2)))",
+    "u_ask": "exp(-gamma*(delta_a - gamma*sigma**2*(1 - 2*q)*(T - t)/2))",
+    "u_bid": "exp(-gamma*(delta_b + gamma*sigma**2*(T - t)*(-2*q - 1)/2))"
+  },
+  "quote_distances": {
+    "delta_ask": "-T*gamma*q*sigma**2 + T*gamma*sigma**2/2 + gamma*q*sigma**2*t - gamma*sigma**2*t/2 + log(gamma/k + 1)/gamma",
+    "delta_bid": "T*gamma*q*sigma**2 + T*gamma*sigma**2/2 - gamma*q*sigma**2*t - gamma*sigma**2*t/2 + log(gamma/k + 1)/gamma",
+    "log_penalty": "log(gamma/k + 1)/gamma",
+    "u_star": "k/(gamma + k)"
+  },
+  "inventory_expansion": {
+    "theta1": "s",
+    "theta2": "gamma*sigma**2*(T - t)/2",
+    "reservation_price": "-T*gamma*q*sigma**2 + gamma*q*sigma**2*t + s",
+    "eq_3_18": "T*gamma*sigma**2 - gamma*sigma**2*t + 2*log(gamma/k + 1)/gamma",
+    "eq_3_18_spread": "T*gamma*sigma**2 - gamma*sigma**2*t + 2*log(gamma/k + 1)/gamma"
+  },
+  "table_spreads": {
+    "0.1": 1.2907704227514234,
+    "0.01": 1.3289085437337023,
+    "0.5": 1.1507282898071234
+  },
+  "inconsistency_note": "INCONSISTENCY NOTE: The analytical derivation (equation 3.18) implies a total spread of gamma*sigma^2*(T-t) + 2/gamma*ln(1+gamma/k), which is time-dependent. However, Tables 1-3 in Avellaneda & Stoikov (2008) report only the constant component 2/gamma*ln(1+gamma/k). This is a genuine reproducibility issue: the time-dependent term gamma*sigma^2*(T-t) is present in the derivation but absent from the printed table values. This inconsistency_flag=True is machine-readable."
+}
